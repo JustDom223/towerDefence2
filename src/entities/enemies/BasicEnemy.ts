@@ -5,8 +5,10 @@ import { Node } from '../../config/MapTypes';
 
 export class BasicEnemy extends EnemyFoundation {
     private static MAX_HEALTH = 100;
-    private static SIZE = 30; // Adjusted size for better visualization
-    private static SPEED = 50; // Adjusted speed for smoother movement
+    private static SIZE = 30;
+    private static SPEED = 50;
+    private static VALUE = 1; 
+    private static DAMAGE = 1
 
     constructor(
         id: string,
@@ -20,6 +22,8 @@ export class BasicEnemy extends EnemyFoundation {
             BasicEnemy.SIZE,
             BasicEnemy.MAX_HEALTH,
             BasicEnemy.SPEED,
+            BasicEnemy.VALUE,
+            BasicEnemy.DAMAGE,
             path,
             onReachedEnd
         );

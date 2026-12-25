@@ -87,7 +87,7 @@ export class Game {
 
     // Initialize game components
     private init(): void {
-        this.loadMap('Level One');
+        this.loadMap('Level Two');
         this.drawPaths();
     
         if (!this.currentMap) return;

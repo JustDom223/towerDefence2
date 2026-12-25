@@ -5,6 +5,8 @@ import { Node } from '../../config/MapTypes';
 export abstract class EnemyFoundation extends Entity {
     protected health: number;
     protected speed: number;
+    protected value: number
+    protected damage: number
     protected path: Node[];
     protected currentNodeIndex: number;
     protected onReachedEnd: () => void;
@@ -16,12 +18,16 @@ export abstract class EnemyFoundation extends Entity {
         size: number,
         health: number,
         speed: number,
+        value: number,
+        damage: number,
         path: Node[],
         onReachedEnd: () => void
     ) {
         super(id, position, size);
         this.health = health;
         this.speed = speed;
+        this.value = value
+        this.damage = damage
         this.path = path;
         this.currentNodeIndex = 1; // Start moving towards the second node
         this.onReachedEnd = onReachedEnd;
